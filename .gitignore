@@ -1,72 +1,20 @@
-# ---------------------------
-# Node.js & Backend
-# ---------------------------
-node_modules/
-dist/
-build/
+# dependencies
+node_modules
+client/node_modules
+server/node_modules
+
+# build
+build
+dist
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-package-lock.json
-pnpm-lock.yaml
-yarn.lock
-
-# Environment variables
-.env
-.env.local
-.env.*.local
-
-# Logs
-logs
-*.log
-*.out
-*.pid
-*.seed
-*.pid.lock
-
-# Coverage / Testing
-coverage/
-.nyc_output/
-jest/
-.vscode-test/
-
-# ---------------------------
-# Frontend (React + Vite)
-# ---------------------------
-# dependencies
-frontend/node_modules/
-frontend/.vite/
-frontend/dist/
-
-# local env files
-frontend/.env
-frontend/.env.local
-frontend/.env.*.local
-
-# build output
-frontend/build/
-
-# ---------------------------
-# IDE / Editor
-# ---------------------------
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-
-# ---------------------------
-# OS / System files
-# ---------------------------
-ehthumbs.db
-Icon?
-Desktop.ini
-
-# ---------------------------
-# Misc
-# ---------------------------
-*.iml
-*.sublime-workspace
-*.sublime-project
